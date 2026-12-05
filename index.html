@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>まるちゃん便利サービス｜石川・富山・福井の便利屋　雪かき・除雪もおまかせ　24時間対応</title>
+<meta name="description" content="石川県を中心に北陸3県へお伺いする便利屋です。雪かき・除雪、草刈り、家具の移動、お掃除、お墓のお手入れまで。24時間対応。お電話一本ですぐにつながり、すぐに向かいます。">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#FFF000;--cyan:#22D3F5;--cyan-l:#E9FBFF;--red:#E60012;--blue:#0A6CB5;--green:#1FA51F;--orange:#F08A00;--ink:#111;--line:#06C755}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;font-weight:500;color:var(--ink);background:var(--cyan);line-height:1.8;font-size:16px;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+a{color:inherit}
+.page{max-width:1000px;margin:0 auto;background:#fff}
+.todo{background:repeating-linear-gradient(-45deg,#FFF3A8,#FFF3A8 6px,#FFD94D 6px,#FFD94D 12px);padding:0 .3em}
+.draftbar{background:#333;color:#fff;font-size:12px;text-align:center;padding:5px 10px}
+
+/* ヘッダー */
+.strip{background:var(--yellow);font-size:12px;padding:6px 28px 0;font-weight:700}
+header{background:var(--yellow);padding:8px 28px 16px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand img{width:72px;height:72px}
+.brand small{display:block;font-size:13px;font-weight:900;background:#fff;border:2px solid var(--ink);padding:0 10px;width:max-content;line-height:1.6}
+.brand b{display:block;font-size:30px;font-weight:900;line-height:1.25;color:var(--red);text-shadow:2px 2px 0 #fff,-2px 2px 0 #fff,2px -2px 0 #fff,-2px -2px 0 #fff,4px 4px 0 var(--ink)}
+.hd-tel{text-decoration:none;text-align:right;line-height:1.3}
+.hd-tel small{display:block;font-size:12px;font-weight:700}
+.hd-tel b{display:block;font-size:34px;font-weight:900;letter-spacing:.01em}
+.hd-tel span{font-size:14px;font-weight:900}
+nav{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:18px 28px;background:var(--cyan)}
+nav a{background:#fff;border:3px solid var(--ink);text-align:center;font-weight:900;font-size:15px;padding:12px 4px;text-decoration:none;box-shadow:3px 3px 0 rgba(0,0,0,.25)}
+nav a:hover{background:var(--yellow)}
+
+/* メイン写真 */
+.hero{position:relative;background:var(--cyan)}
+.hero img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.hero-title{position:absolute;left:0;right:0;top:0;padding:14px 20px 40px;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,0));color:#fff;font-weight:900;font-size:clamp(22px,4.6vw,44px);line-height:1.3;text-shadow:0 3px 0 #000,2px 2px 0 #000,-2px 2px 0 #000}
+.hero-title em{font-style:normal;color:var(--yellow)}
+.burst{position:absolute;right:3%;top:34%;background:var(--red);color:#fff;font-weight:900;font-size:clamp(15px,2.6vw,26px);line-height:1.35;text-align:center;padding:16px 22px;border-radius:50% 46% 52% 44%/48% 54% 46% 52%;transform:rotate(-8deg);border:4px solid #fff;box-shadow:0 4px 0 rgba(0,0,0,.3)}
+.badges{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:14px 20px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.6))}
+.badges div{background:#fff;border:3px solid var(--green);border-radius:10px;text-align:center;font-weight:900;line-height:1.35;padding:8px 4px;font-size:clamp(12px,1.7vw,16px)}
+.badges b{display:block;color:var(--red);font-size:clamp(18px,3vw,30px)}
+
+/* 電話の帯 */
+.call{display:grid;grid-template-columns:230px 1fr;align-items:stretch;gap:18px;border:4px solid var(--orange);margin:34px 28px 8px;text-decoration:none;position:relative;background:#fff}
+.call img{width:100%;height:100%;object-fit:cover}
+.call .t{padding:14px 150px 14px 0}
+.call .t i{display:block;font-style:normal;font-weight:900;font-size:clamp(17px,2.4vw,24px)}
+.call .t em{display:block;font-style:normal;font-weight:900;color:var(--orange);font-size:clamp(20px,3.2vw,32px);line-height:1.3}
+.call .t b{display:block;font-weight:900;font-size:clamp(34px,6vw,56px);line-height:1.15;font-style:italic}
+.call .t span{font-weight:900;font-size:clamp(15px,2vw,20px)}
+.call .free{position:absolute;right:-4px;top:-4px;background:var(--orange);color:#fff;font-weight:900;text-align:center;line-height:1.35;padding:18px 20px 24px;border-radius:0 0 0 70px;font-size:clamp(14px,2vw,20px)}
+.tap{text-align:center;font-size:14px}
+.tap b{display:block;color:var(--blue);font-size:22px;font-weight:900}
+
+/* 見出し */
+h2{border:4px solid var(--cyan);text-align:center;font-size:clamp(20px,3.4vw,30px);font-weight:900;padding:16px 10px;margin:48px 28px 26px;line-height:1.4}
+.big{text-align:center;font-weight:900;font-size:clamp(24px,4.4vw,42px);line-height:1.4;margin:40px 20px 0}
+.big .g{color:var(--green)} .big .r{color:var(--red)}
+
+/* お困りごと */
+.worry{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;padding:0 28px}
+.worry img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.worry p{font-weight:900;font-size:clamp(28px,5.4vw,54px);line-height:1.35}
+.worry p em{font-style:normal;color:var(--red)}
+.checks{list-style:none;border:1px solid #bbb;margin:22px 28px 0;padding:18px 22px;display:grid;grid-template-columns:1fr 1fr;gap:8px 20px}
+.checks li{color:var(--blue);font-weight:700;font-size:18px;padding-left:38px;position:relative}
+.checks li::before{content:"";position:absolute;left:0;top:5px;width:22px;height:22px;border:3px solid var(--ink)}
+.checks li::after{content:"";position:absolute;left:5px;top:0;width:22px;height:12px;border-left:5px solid var(--red);border-bottom:5px solid var(--red);transform:rotate(-48deg)}
+
+/* 3つの理由 */
+.reason{display:grid;grid-template-columns:260px 1fr;gap:18px;border:1px solid #bbb;padding:16px;margin:0 28px 22px;align-items:start}
+.reason img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.reason h3{color:var(--blue);font-size:22px;font-weight:700;letter-spacing:.06em;margin-bottom:6px}
+
+/* 雪 */
+.snow{background:#EAF6FD;margin:0 28px;padding:20px;border:3px solid #7CC4EE}
+.snow .ph{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.snow .ph img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.snow h3{font-size:clamp(22px,3.6vw,32px);font-weight:900;text-align:center;margin:16px 0 4px}
+.snow h3 em{font-style:normal;color:var(--red)}
+.snow ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.snow li{background:#fff;border-left:8px solid var(--blue);padding:8px 14px;font-weight:900}
+
+/* サービス */
+.lead{padding:0 28px;margin-bottom:22px}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:0 28px}
+.svc article{background:var(--cyan-l);border:1px solid #9ad;padding:12px}
+.svc h3{color:var(--blue);text-align:center;font-size:22px;font-weight:700;letter-spacing:.08em;margin-bottom:8px}
+.svc img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.svc ul{list-style:none;margin:12px 0 10px}
+.svc li::before{content:"・"}
+.svc p{font-size:15px}
+.svc article:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 11px);margin:0 auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 28px;margin-top:26px}
+.chips span{border:2px solid var(--blue);color:var(--blue);font-weight:700;padding:4px 14px;border-radius:999px;background:#fff}
+.imgnote{font-size:12px;color:#555;padding:10px 28px 0;text-align:right}
+
+/* 流れ */
+.flow{list-style:none;counter-reset:s;padding:0 28px;display:grid;gap:14px}
+.flow li{counter-increment:s;display:grid;grid-template-columns:86px 1fr;gap:16px;align-items:center;border:1px solid #bbb;padding:14px}
+.flow li::before{content:counter(s);width:86px;height:86px;border-radius:50%;background:var(--cyan);color:#fff;font-weight:900;font-size:44px;display:flex;align-items:center;justify-content:center;text-shadow:2px 2px 0 rgba(0,0,0,.25)}
+.flow h3{font-size:21px;font-weight:900;color:var(--blue)}
+
+/* エリア */
+.area{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:0 28px}
+.area div{border:3px solid var(--ink);text-align:center;padding:18px 8px;font-weight:700}
+.area div:first-child{background:var(--yellow)}
+.area b{display:block;font-size:28px;font-weight:900}
+
+/* ごあいさつ */
+.hello{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center;margin:0 28px;border:3px solid var(--red);padding:22px;border-radius:14px}
+.hello h3{font-size:22px;font-weight:900;line-height:1.5;margin-bottom:8px}
+.hello .sign{font-weight:900;text-align:right;margin-top:10px}
+
+/* 会社概要 */
+table{width:calc(100% - 56px);margin:0 28px;border-collapse:collapse}
+th,td{border:1px solid #999;padding:12px 16px;text-align:left;vertical-align:top}
+th{width:28%;background:var(--cyan-l);font-weight:900;white-space:nowrap}
+
+/* 連絡 */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:0 28px;margin-top:20px}
+.contact a{display:block;text-align:center;text-decoration:none;font-weight:900;color:#fff;padding:18px 10px;border-radius:12px;border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink);font-size:22px;line-height:1.4}
+.contact a small{display:block;font-size:14px}
+.contact .tel{background:var(--red)} .contact .ln{background:var(--line)}
+
+footer{background:var(--ink);color:#fff;text-align:center;padding:30px 20px 100px;margin-top:50px;font-size:14px}
+footer img{width:60px;margin:0 auto 8px}
+.fix{display:none}
+
+@media (max-width:760px){
+  .strip,header,nav{padding-left:14px;padding-right:14px}
+  h2,.call,.snow,.hello,.checks,.reason{margin-left:14px;margin-right:14px}
+  .worry,.svc,.flow,.area,.contact,.chips,.lead,.imgnote{padding-left:14px;padding-right:14px}
+  table{width:calc(100% - 28px);margin:0 14px}
+  .strip{font-size:11px}
+  .brand img{width:54px;height:54px}
+  .brand b{font-size:21px}
+  .hd-tel{width:100%;text-align:center;background:#fff;border:3px solid var(--ink);padding:6px}
+  .hd-tel b{font-size:30px}
+  nav{grid-template-columns:repeat(3,1fr);gap:6px;padding-top:10px;padding-bottom:10px}
+  nav a{font-size:13px;padding:9px 2px;border-width:2px}
+  .hero img{aspect-ratio:1/1}
+  .burst{top:36%;padding:10px 14px}
+  .badges{gap:5px;padding:8px}
+  .call{grid-template-columns:1fr}
+  .call img{display:none}
+  .call .t{padding:48px 12px 14px;text-align:center}
+  .call .free{border-radius:0 0 0 40px;padding:6px 14px 10px}
+  .call .free br{display:none}
+  .worry{grid-template-columns:1fr;text-align:center}
+  .checks{grid-template-columns:1fr}
+  .checks li{font-size:16px}
+  .reason{grid-template-columns:1fr}
+  .snow ul,.svc{grid-template-columns:1fr}
+  .svc article:last-child:nth-child(odd){width:auto}
+  .flow li{grid-template-columns:60px 1fr}
+  .flow li::before{width:60px;height:60px;font-size:30px}
+  .area b{font-size:21px}
+  .hello{grid-template-columns:1fr}
+  .hello img{width:110px;margin:0 auto}
+  th{white-space:normal;width:32%}
+  th,td{padding:10px}
+  .contact{grid-template-columns:1fr}
+  .fix{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;border-top:3px solid var(--ink)}
+  .fix a{display:flex;align-items:center;justify-content:center;min-height:60px;font-weight:900;font-size:17px;text-decoration:none;color:#fff}
+  .fix a:first-child{background:var(--red)} .fix a:last-child{background:var(--line)}
+}
+</style>
+</head>
+<body>
+<div class="page" id="top">
+
+
+<div class="strip">石川・富山・福井の便利屋 まるちゃん便利サービス　雪かきから暮らしの困りごとまで 24時間対応</div>
+<header>
+  <a class="brand" href="#top">
+    <img src="logo.svg" alt="">
+    <span><small>石川・富山・福井</small><b>まるちゃん便利サービス</b></span>
+  </a>
+  <a class="hd-tel" href="tel:09082660614">
+    <small>「ホームページを見た！」とお電話ください♪</small>
+    <b>090-8266-0614</b>
+    <span>受付時間／24時間対応</span>
+  </a>
+</header>
+<nav>
+  <a href="#snow">雪かき・除雪</a>
+  <a href="#service">できること</a>
+  <a href="#reason">選ばれる理由</a>
+  <a href="#flow">ご利用の流れ</a>
+  <a href="#company">会社概要</a>
+</nav>
+
+<div class="hero">
+  <img src="img/hero.jpg" alt="雪の住宅街でスコップを持つスタッフ">
+  <div class="hero-title">困ったら <em>まるちゃん</em>に<br>すぐ出て すぐ向かいます</div>
+  <div class="burst">石川・富山・福井<br>北陸3県に対応！</div>
+  <div class="badges">
+    <div>受付は<b>24時間</b>対応</div>
+    <div>お電話<b>一本</b>ですぐ向かう</div>
+    <div><b>雪かき</b>除雪もOK</div>
+  </div>
+</div>
+
+<a class="call" href="tel:09082660614">
+  <img src="img/denwa.jpg" alt="電話に出るスタッフ">
+  <div class="t">
+    <i>一本のお電話ですぐ向かいます！</i>
+    <em>まるちゃん便利サービス</em>
+    <b>090-8266-0614</b>
+    <span>受付 24時間対応</span>
+  </div>
+  <div class="free">ご相談<br>だけでも<br>OK</div>
+</a>
+<p class="tap">↑タップで電話が繋がります↑<b>まずは電話でご相談</b></p>
+
+<h2>一つでも当てはまればご相談ください</h2>
+<div class="worry">
+  <img src="img/komari.jpg" alt="困った表情で電話をかける女性">
+  <p>こんな<br><em>“お困りごと”</em><br>ありませんか？</p>
+</div>
+<ul class="checks">
+  <li>朝起きたら雪で車が出せない</li>
+  <li>腰が心配で雪かきができない</li>
+  <li>離れて暮らす親の家が心配</li>
+  <li>重たい家具を動かせない</li>
+  <li>庭の草が伸びたままになっている</li>
+  <li>お墓参りに行けていない</li>
+  <li>誰に頼めばいいか分からない</li>
+  <li>とにかく急いで来てほしい</li>
+</ul>
+
+<p class="big">あなたの<span class="g">お困りごと</span>に<br><span class="r">すぐ向かいます！！</span></p>
+
+<h2 id="reason">まるちゃんが選ばれる3つの理由</h2>
+<div class="reason">
+  <img src="img/denwa.jpg" alt="電話に出るスタッフ">
+  <div><h3>1. すぐ つながる</h3><p>受付は24時間対応です。お電話には担当者が直接出ます。出られなかったときは、こちらから必ず折り返します。</p></div>
+</div>
+<div class="reason">
+  <img src="img/hikkoshi.jpg" alt="軽バンに荷物を積むスタッフ">
+  <div><h3>2. すぐ 向かう</h3><p>お話をうかがったら、いつ着けるかをその場でお伝えします。石川県を中心に、富山・福井までお伺いします。</p></div>
+</div>
+<div class="reason">
+  <img src="img/mitsumori.jpg" alt="見積書を見せながらご夫婦に説明するスタッフ">
+  <div><h3>3. 先に 金額を伝える</h3><p>作業の前に、内容と金額をお伝えします。ご納得いただいてから始めます。</p></div>
+</div>
+
+<h2 id="snow">雪かき・除雪 おまかせください</h2>
+<div class="snow">
+  <div class="ph">
+    <img src="img/snow1.jpg" alt="玄関先の雪かきをするスタッフ">
+    <img src="img/snow2.jpg" alt="駐車場の車まわりを除雪するスタッフ">
+  </div>
+  <h3>北陸の冬の困りごとに <em>スコップを持って</em>伺います</h3>
+  <p>朝起きたら車が出せない。玄関までの道がふさがっている。腰が心配で、もう自分ではできない。そんなときはお電話ください。</p>
+  <ul>
+    <li>玄関先・通路の雪かき</li>
+    <li>駐車場・車まわりの除雪</li>
+    <li>お店や事務所の出入口の除雪</li>
+    <li>離れて暮らすご家族の家の雪かき</li>
+  </ul>
+  <p>大雪の日はご依頼が重なります。早めのご連絡が確実です。</p>
+</div>
+
+<h2 id="service">お困りごとを教えてください！</h2>
+<p class="lead">「誰に頼めばいいんだろう…」というお悩みは、まるちゃん便利サービスに何でもご相談ください。</p>
+<div class="svc">
+  <article><h3>雪かき・除雪</h3><img src="img/snow1.jpg" alt="雪かきをするスタッフ"><ul><li>玄関や通路の雪をどけてほしい</li><li>車を出せるようにしてほしい</li><li>実家の雪かきを頼みたい</li></ul><p>北陸の雪のことなら、まずお電話ください。</p></article>
+  <article><h3>草刈り・庭の手入れ</h3><img src="img/kusa.jpg" alt="庭で草刈りをするスタッフ"><ul><li>伸びた草を刈ってほしい</li><li>枝を切ってほしい</li><li>落ち葉を片付けてほしい</li></ul><p>お庭や空き地をすっきりさせます。</p></article>
+  <article><h3>家具の移動・組み立て</h3><img src="img/kagu.jpg" alt="タンスを運ぶスタッフ"><ul><li>重たい家具を動かしたい</li><li>模様替えを手伝ってほしい</li><li>買った家具を組み立ててほしい</li></ul><p>一人では動かせない物もおまかせください。</p></article>
+  <article><h3>引越しのお手伝い</h3><img src="img/hikkoshi.jpg" alt="段ボールを運ぶスタッフ"><ul><li>荷造りを手伝ってほしい</li><li>荷物を運び出してほしい</li><li>荷ほどきまで頼みたい</li></ul><p>近くへの引越しや、部屋の入れ替えにも。</p></article>
+  <article><h3>お掃除</h3><img src="img/souji.jpg" alt="キッチンを掃除するスタッフ"><ul><li>水まわりをきれいにしたい</li><li>換気扇や窓を掃除してほしい</li><li>手の届かない所を頼みたい</li></ul><p>気になっていた所を、まとめてきれいに。</p></article>
+  <article><h3>お墓のお掃除・お参り</h3><img src="img/ohaka.jpg" alt="墓石を拭くスタッフ"><ul><li>遠方でお墓参りに行けない</li><li>お墓をきれいにしておきたい</li><li>お花を供えてほしい</li></ul><p>行けない方に代わって、ていねいに。</p></article>
+  <article><h3>お買い物・各種代行</h3><img src="img/kaimono.jpg" alt="買い物袋を届けるスタッフ"><ul><li>買い出しを頼みたい</li><li>届け物をしてほしい</li><li>順番待ちを代わってほしい</li></ul><p>外に出にくい日も、代わりに動きます。</p></article>
+  <article><h3>スマホ・ネットの設定</h3><img src="img/sumaho.jpg" alt="スマートフォンの使い方を教えるスタッフ"><ul><li>初期設定が分からない</li><li>使い方を教えてほしい</li><li>ネットにつながらない</li></ul><p>となりに座って、ゆっくりご案内します。</p></article>
+  <article><h3>ちょっとした修理</h3><img src="img/shuri.jpg" alt="棚を取り付けるスタッフ"><ul><li>棚を取り付けてほしい</li><li>建てつけを直してほしい</li><li>手すりを付けたい</li></ul><p>大工さんを呼ぶほどでもない、という所に。</p></article>
+</div>
+<div class="chips"><span>見守り・安否確認</span><span>空き家の見回り</span><span>お部屋・物置の片付け</span><span>電球の交換</span><span>そのほか何でもご相談ください</span></div>
+<p class="imgnote">※写真はイメージです</p>
+
+<h2 id="flow">ご利用の流れ</h2>
+<ol class="flow">
+  <li><div><h3>ご連絡</h3><p>お電話・LINEで「何に困っているか」をお聞かせください。写真があると話が早く進みます。</p></div></li>
+  <li><div><h3>金額のご案内</h3><p>作業の内容と金額、うかがえる日時をお伝えします。</p></div></li>
+  <li><div><h3>お伺い・作業</h3><p>お約束の時間に伺います。作業前に、もう一度内容を一緒に確認します。</p></div></li>
+  <li><div><h3>確認・お支払い</h3><p>仕上がりを見ていただいてから、お支払いです。</p></div></li>
+</ol>
+
+<h2 id="area">お伺いできる地域</h2>
+<div class="area">
+  <div><b>石川県</b>中心エリア</div>
+  <div><b>富山県</b>ご相談ください</div>
+  <div><b>福井県</b>ご相談ください</div>
+</div>
+
+<h2>ごあいさつ</h2>
+<div class="hello">
+  <img src="logo.svg" alt="">
+  <div>
+    <h3>「来てくれて助かった」を<br>北陸のあちこちに</h3>
+    <p>困ったとき、いちばん心細いのは「誰に頼めばいいか分からない」ことだと思います。まるちゃん便利サービスは、電話に出ること、すぐ向かうこと、約束を守ること。この当たり前を積み重ねていきます。</p>
+    <p class="sign">まるちゃん便利サービス　スタッフ一同</p>
+  </div>
+</div>
+
+<h2 id="company">会社概要</h2>
+<table>
+  <tr><th>サービス名</th><td>まるちゃん便利サービス</td></tr>
+  <tr><th>運営会社</th><td>株式会社常笑（じょうしょう）</td></tr>
+  <tr><th>代表者</th><td>代表取締役　堀 真実</td></tr>
+  <tr><th>所在地</th><td>〒160-0023　東京都新宿区西新宿三丁目3番13号 西新宿水間ビル6階</td></tr>
+  <tr><th>設立</th><td>2026年2月18日</td></tr>
+  <tr><th>資本金</th><td>900万円</td></tr>
+  <tr><th>法人番号</th><td>6011101115060</td></tr>
+  <tr><th>事業内容</th><td>木造建築工事業（建方工事）、人材サービス、便利屋サービス（まるちゃん便利サービス）</td></tr>
+  <tr><th>会社サイト</th><td><a href="https://jyoushou.com/" target="_blank" rel="noopener">https://jyoushou.com/</a></td></tr>
+  <tr><th>サービス担当</th><td>石丸</td></tr>
+  <tr><th>電話番号</th><td>090-8266-0614</td></tr>
+  <tr><th>受付時間</th><td>24時間対応</td></tr>
+  <tr><th>対応エリア</th><td>石川県を中心に、富山県・福井県</td></tr>
+</table>
+
+<h2 id="contact">まずは お電話ください</h2>
+<a class="call" href="tel:09082660614" style="margin-top:0">
+  <img src="img/hero.jpg" alt="スコップを持つスタッフ">
+  <div class="t">
+    <i>ご相談だけでもかまいません</i>
+    <em>まるちゃん便利サービス</em>
+    <b>090-8266-0614</b>
+    <span>受付 24時間対応</span>
+  </div>
+  <div class="free">24時間<br>対応</div>
+</a>
+<div class="contact">
+  <a class="tel" href="tel:09082660614"><small>お急ぎの方はこちら</small>電話をかける</a>
+  <a class="ln" href="https://line.me/ti/p/~mm88maru" target="_blank" rel="noopener"><small>写真を送って相談できます</small>LINEで相談する</a>
+</div>
+
+<footer>
+  <img src="logo.svg" alt="">
+  <p>まるちゃん便利サービス</p>
+  <p>運営：株式会社常笑</p>
+  <p style="margin-top:8px;opacity:.7">&copy; 2026 株式会社常笑</p>
+</footer>
+</div>
+
+<div class="fix">
+  <a href="tel:09082660614">電話する</a>
+  <a href="https://line.me/ti/p/~mm88maru" target="_blank" rel="noopener">LINEで相談</a>
+</div>
+</body>
+</html>

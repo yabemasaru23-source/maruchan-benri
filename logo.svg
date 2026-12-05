@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="まるちゃん便利サービスのきつねマーク">
+  <circle cx="60" cy="60" r="56" fill="#FFF6E5" stroke="#D7332A" stroke-width="6"/>
+  <path d="M24 20 L52 40 L30 60 Z" fill="#D7332A"/>
+  <path d="M96 20 L68 40 L90 60 Z" fill="#D7332A"/>
+  <path d="M30 29 L45 40 L33 51 Z" fill="#5A2A1A"/>
+  <path d="M90 29 L75 40 L87 51 Z" fill="#5A2A1A"/>
+  <path d="M60 34 C84 34 98 50 96 64 C94 80 74 98 60 101 C46 98 26 80 24 64 C22 50 36 34 60 34 Z" fill="#E8452F"/>
+  <path d="M24 64 C36 65 50 70 60 84 C70 70 84 65 96 64 C94 80 74 98 60 101 C46 98 26 80 24 64 Z" fill="#FFF6E5"/>
+  <path d="M38 61 q6 -7 12 0" fill="none" stroke="#3A1E12" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M70 61 q6 -7 12 0" fill="none" stroke="#3A1E12" stroke-width="3.2" stroke-linecap="round"/>
+  <ellipse cx="60" cy="93" rx="5.5" ry="4" fill="#3A1E12"/>
+  <circle cx="36" cy="72" r="4.5" fill="#F7A9A0" opacity=".8"/>
+  <circle cx="84" cy="72" r="4.5" fill="#F7A9A0" opacity=".8"/>
+</svg>
